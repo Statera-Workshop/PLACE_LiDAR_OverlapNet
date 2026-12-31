@@ -1,0 +1,30 @@
+{
+  "model": "ps_overlapnet",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.871666669845581,
+  "baseline": 0.8683333396911621,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.9183
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 16:44:40",
+  "extra": {
+    "data": "KITTI Object, synthetic routes",
+    "seed": 777,
+    "light_reimplementation": true,
+    "params": 255345,
+    "train_min": 1.8,
+    "simple_reference_recall1": 0.8683333396911621,
+    "peak_vram_gb": 0.23,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.9441233120361965,
+  "last10_loss": 1.1907342065374056,
+  "steps": 6000,
+  "gpu_h": 0.031,
+  "end": "2026-12-31 16:46:33"
+}

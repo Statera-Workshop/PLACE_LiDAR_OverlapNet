@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "ps_overlapnet_model.pth",
+      "run": "ps_overlapnet",
+      "sha256": "3a72c77e079e866358964d60eacd0a61baf8596cdcf0e0bc70b1a3626167ee81",
+      "mb": 1.0
+    }
+  ]
+}
