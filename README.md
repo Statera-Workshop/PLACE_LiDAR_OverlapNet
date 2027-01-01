@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| OverlapNet | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | fail(below_min) | 0.872 | 0 / 1 |
+| OverlapNet | `representation.feature_embedding` | supervised (place identity) | from_scratch, S budget | fail(below_min) | 0.872 | 0 / 3 |
 
 ## Method
 
@@ -29,6 +29,10 @@ Value: recall@1.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `ps_overlapnet` | 0.872 | 0.868 | 0.918 | 1.944 -> 1.191 | fail(below_min) |
+| 778 | `ps_overlapnet_s778` | 0.855 | 0.868 | 0.918 | 1.913 -> 1.211 | fail(below_min) |
+| 779 | `ps_overlapnet_s779` | 0.862 | 0.868 | 0.918 | 1.902 -> 1.193 | fail(below_min) |
+
+All 3 finished seeds: mean 0.863, range 0.855 - 0.872 (failed runs included).
 
 ![training loss](curve.png)
 
@@ -50,6 +54,8 @@ Synthetic revisits only (KITTI Object has no second drive through a place).
 **This method did not pass the S rule here (seed 777).** The failed runs are published as they are:
 
 - seed 777 (`ps_overlapnet`): fail(below_min) - 0.871666669845581 < 0.9183
+- seed 778 (`ps_overlapnet_s778`): fail(below_min) - 0.8550000190734863 < 0.9183
+- seed 779 (`ps_overlapnet_s779`): fail(below_min) - 0.8616666793823242 < 0.9183
 
 If you can make it pass on the same data and budget, please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files.
 
