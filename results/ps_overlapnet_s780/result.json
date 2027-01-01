@@ -1,0 +1,30 @@
+{
+  "model": "ps_overlapnet_s780",
+  "group": "PLACE",
+  "stage": "S-train",
+  "metric": "recall_at_1",
+  "value": 0.8516666889190674,
+  "baseline": 0.8683333396911621,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.9183
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 00:52:45",
+  "extra": {
+    "data": "KITTI Object, synthetic routes",
+    "seed": 780,
+    "light_reimplementation": true,
+    "params": 255345,
+    "train_min": 1.8,
+    "simple_reference_recall1": 0.8683333396911621,
+    "peak_vram_gb": 0.23,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.919345001677672,
+  "last10_loss": 1.1949224803845089,
+  "steps": 6000,
+  "gpu_h": 0.032,
+  "end": "2027-01-02 00:54:39"
+}
